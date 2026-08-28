@@ -1,0 +1,23 @@
+# --- Python environments ---
+venv/
+ven/
+__pycache__/
+*.pyc
+
+# --- Third-party dependency (clone separately, see README) ---
+mujoco_menagerie/
+
+# --- Training logs (regenerate via train.py; large, many runs) ---
+logs/PPO_*/
+logs/evaluations.npz
+
+# --- Model checkpoints ---
+# Keep only the final model, best model, and normalization stats.
+# Intermediate step checkpoints are large and regenerable via train.py.
+models/*_steps.zip
+models/go2_*
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/

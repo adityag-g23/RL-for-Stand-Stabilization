@@ -1,0 +1,8 @@
+mujoco==3.3.7
+gymnasium==1.1.1
+stable_baselines3==2.7.1
+torch==2.8.0
+numpy==2.0.2
+opencv-python==4.13.0.92
+noise==1.2.2
+matplotlib==3.9.4
